@@ -1,2 +1,36 @@
-# Questara_Studymate
-📚 StudyMate – AI-Powered PDF Study Assistant StudyMate is an AI-powered app built with Streamlit that helps you study smarter by allowing you to upload PDF documents, ask questions, and get accurate answers based on the content. It uses semantic search with FAISS and a IBM watsonxai-style model via Hugging Face to provide context-aware responses. 
+Questara_Studymate
+
+
+📚 StudyMate – AI-Powered PDF Study Assistant
+
+Upload PDFs, ask natural language questions, and get instant, accurate answers. Summarize and download notes for easy revision.
+
+
+
+⚙️ Tech Stack
+
+Streamlit | PyMuPDF | FAISS | Hugging Face LLM
+
+
+🚀 Features
+
+Multiple PDF upload
+
+Natural language Q&A
+
+Context-aware answers
+
+Download summaries
+
+
+
+👨‍💻 Team
+
+Dashami C A | Madhuri| Nikita M K
+
+
+
+🏆 Hackathon
+
+Built during CognitiveX – GenAI Hackathon 2025 at BIET (with Smartbridge & IBM SkillsBuild)
+

@@ -26,7 +26,7 @@ Download summaries
 
 👨‍💻 Team
 
-Dashami C A | Madhuri| Nikita M K
+Dashami C A | Madhuri V P| Nikita M K
 
 
 
